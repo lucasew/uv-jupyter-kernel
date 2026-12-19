@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 
 import argparse
-import os
 import json
+import os
 import re
 import shutil
-from pathlib import Path
 import sys
-from typing import Dict, Any
+from pathlib import Path
+from typing import Any
 
 
 def validate_version(version: str) -> str:
@@ -66,7 +66,7 @@ def get_kernel_dir() -> Path:
     return Path.home() / ".local" / "share" / "jupyter" / "kernels"
 
 
-def create_kernel_config(uv_path: str, version: str) -> Dict[str, Any]:
+def create_kernel_config(uv_path: str, version: str) -> dict[str, Any]:
     """
     Generates the configuration dictionary for the Jupyter kernel.
 
