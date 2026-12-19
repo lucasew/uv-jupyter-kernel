@@ -1,10 +1,10 @@
-import unittest
-from unittest.mock import patch
-import sys
-from pathlib import Path
-import os
 import argparse
 import json
+import os
+import sys
+import unittest
+from pathlib import Path
+from unittest.mock import patch
 
 # Add root to sys.path to allow import
 sys.path.append(os.getcwd())
